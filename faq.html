@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ - QLA Solutions</title>
+
+    <link rel="icon" type="image/png" href="assets/QLA_Solutionss.png">
+
+  
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        .container {
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: #fff;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        h1 {
+            text-align: center;
+            margin-bottom: 30px;
+            color: #1a597e;
+        }
+        .faq-item {
+            border-bottom: 1px solid #ddd;
+            margin-bottom: 15px;
+        }
+        .faq-question {
+            width: 100%;
+            background: none;
+            border: none;
+            padding: 15px 0;
+            text-align: left;
+            font-size: 1.1em;
+            font-weight: bold;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+        }
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease-out;
+            padding-left: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Frequently Asked Questions (FAQ)</h1>
+
+        <!-- FAQ List -->
+        <div class="faq-list">
+
+            <!--  1 -->
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>What services does QLA Solutions offer?</span>
+                    <span>+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>We offer a comprehensive range of digital services, including Web Development, UI/UX Design, Branding & Identity, Pitch Deck Design, and Digital Marketing. Our goal is to provide end-to-end solutions for your brand's digital needs.</p>
+                </div>
+            </div>
+
+            <!--  2 -->
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>How long does a typical website project take?</span>
+                    <span>+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>The timeline for a website project varies depending on its complexity. A basic informational website might take 4-6 weeks, while a more complex e-commerce or custom platform could take 3 months or more. We provide a detailed project timeline after our initial consultation.</p>
+                </div>
+            </div>
+
+            <!--  3 -->
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>What is your design and development process?</span>
+                    <span>+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Our process is collaborative and transparent. It typically includes: <br>1. Discovery & Strategy <br>2. UI/UX Design & Prototyping <br>3. Development & Coding <br>4. Testing & Quality Assurance <br>5. Launch & Post-launch Support.</p>
+                </div>
+            </div>
+
+            <!-- 4 -->
+            <div class="faq-item">
+                <button class="faq-question">
+                    <span>How do we get started?</span>
+                    <span>+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Getting started is easy! Simply visit our <a href="contact.html" style="color: #1a597e;">Contact Page</a> and fill out the form. We'll schedule a free consultation to discuss your project goals and how we can help you achieve them.</p>
+                </div>
+            </div>
+
+        </div>
+        
+        <div style="text-align: center; margin-top: 40px;">
+            <a href="index.html" style="text-decoration: none; background-color: #1a597e; color: white; padding: 10px 20px; border-radius: 5px;">Go Back to Home</a>
+        </div>
+        
+    </div>
+
+   
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const faqQuestions = document.querySelectorAll('.faq-question');
+            faqQuestions.forEach(question => {
+                question.addEventListener('click', () => {
+                    const answer = question.nextElementSibling;
+                    const icon = question.querySelector('span:last-child');
+                    
+                    if (answer.style.maxHeight) {
+                        answer.style.maxHeight = null;
+                        icon.textContent = '+';
+                    } else {
+                        answer.style.maxHeight = answer.scrollHeight + "px";
+                        icon.textContent = '-';
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>

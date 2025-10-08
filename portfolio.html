@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - QLA Solutions</title>
+    <link rel="stylesheet" href="style.css"> 
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="icon" type="image/png" href="assets/QLA_Solutionss.png">
+</head>
+
+<body>
+
+    <header id="page-header">
+        <!-- Top Bar -->
+        <div class="top-bar">
+            <div class="container">
+                <div class="social-icons">
+                    <span class="divider-line"></span>
+                    <p class="phone-number">+1 863 800 0091</p>
+                    <span class="divider-line"></span>
+                </div>
+                <div class="contact-info">
+                    <span class="divider-line"></span>
+                    <a href="mailto:qlaenterprisesservices@gmail.com"><i class="fas fa-envelope"></i>qlaenterprisesservices@gmail.com</a>
+                    <span class="divider-line"></span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Navigation -->
+        <nav class="main-nav" id="main-navbar">
+            <div class="container">
+                <a href="index.html" class="logo"> 
+                    <img src="assets/QLA_Solutionss.png" alt="QLA Solutions Logo">
+                </a>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="portfolio.html" class="active">Portfolios</a></li>
+                    <li><a href="contact.html">Contacts</a></li>
+                </ul>
+                <button class="mobile-menu-toggle" id="mobile-menu-toggle-btn" aria-label="Open Menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Mobile Navigation Panel -->
+    <div class="mobile-nav-panel" id="mobile-nav">
+        <button class="mobile-menu-close" id="mobile-menu-close-btn" aria-label="Close Menu">
+            <i class="fas fa-times"></i>
+        </button>
+        <ul class="mobile-nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="portfolio.html" class="active">Portfolios</a></li>
+            <li><a href="contact.html">Contacts</a></li>
+        </ul>
+    </div>
+
+    <section class="page-banner-section">
+        <div class="banner-background-animation">
+            <div class="wave-dots"></div>
+        </div>
+        <div class="container banner-content-container">
+            <div class="banner-text">
+                <h1>Our Portfolio</h1>
+            </div>
+            <div class="banner-breadcrumbs">
+                <a href="index.html">HOME</a>
+                <span class="breadcrumb-separator"><i class="fas fa-chevron-right"></i></span>
+                <span>Portfolio</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="portfolio-section">
+        <div class="container">
+            <div class="section-header-center">
+                <span class="section-tag-lightbg">// LATEST CASE STUDIES</span>
+                <h2>Explore Our Projects</h2>
+                <p class="portfolio-description">At QLA Solutions, we believe that software development is more than just a tool—it's a pathway to achieving your business goals. Our success stems from the cooperation and trust we build with our clients, ensuring that every project delivers valuable results.</p>
+            </div>
+
+            <div class="portfolio-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="branding">Branding</button>
+                <button class="filter-btn" data-filter="logo">Logo</button>
+                <button class="filter-btn" data-filter="uiux">UI/UX Design</button>
+                <button class="filter-btn" data-filter="web">Web Development</button>
+            </div>
+
+            <div class="portfolio-gallery-grid">
+                <div class="gallery-item branding web"><img src="assets/ui-1.jpeg" alt="VR Project - Branding & Web"></div>
+                <div class="gallery-item uiux mobile"><img src="assets/brand-1.jpeg" alt="Mobile App - UI/UX"></div>
+                <div class="gallery-item web"><img src="assets/logo-1.jpeg" alt="Website on Laptop - Web Dev"></div>
+                <div class="gallery-item logo branding"><img src="assets/logo-2.jpeg" alt="Logo Design - Branding"></div>
+                <div class="gallery-item logo branding"><img src="assets/brand-2.jpeg" alt="Logo Design - Branding"></div>
+                <div class="gallery-item uiux web"><img src="assets/brand-3.jpeg" alt="Dashboard Design - UI/UX & Web"></div>
+                <div class="gallery-item branding"><img src="assets/ui-2.jpeg" alt="Brochure Design - Branding"></div>
+                <div class="gallery-item logo branding"><img src="assets/brand-4.jpeg" alt="Logo Design - Branding"></div>
+                <div class="gallery-item logo branding"><img src="assets/logo-3.jpeg" alt="Logo Design - Branding"></div>
+                <div class="gallery-item web uiux"><img src="assets/ui-3.jpeg" alt="E-commerce Site - Web & UI/UX"></div>
+                <div class="gallery-item logo branding"><img src="assets/brand-4.jpeg" alt="Logo Design - Branding"></div>
+                <div class="gallery-item logo branding"><img src="assets/logo-4.jpeg" alt="Logo Design - Branding"></div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="site-footer-darkblue">
+        <div class="container footer-main-container">
+            <div class="footer-top-row">
+                <div class="footer-newsletter">
+                   <h3>We bake emails too. <br>Contact us to receive the latest news.</h3>
+                    <form class="newsletter-form" id="footerNewsletterForm">
+                        <input type="email" name="footer_email" placeholder="Email Address" required>
+                        <button type="submit" aria-label="Subscribe"><i class="fas fa-arrow-right"></i></button>
+                    </form>
+                </div>
+                <div class="footer-nav-columns">
+                    <div class="footer-nav-col">
+                        <h4>GET IN TOUCH</h4> 
+                        <ul>
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="about.html">About Us</a></li>
+                            <li><a href="services.html">Services</a></li>
+                            <li><a href="portfolio.html">Portfolios</a></li>
+                            <li><a href="contact.html">Contacts</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-nav-col">
+                        <h4>COMPANY RULES</h4> 
+                        <ul>
+                            <li><a href="faq.html">FAQ</a></li>     
+                            <li><a href="use.html">Terms of Use</a></li>
+                            <li><a href="privacy.html">Privacy</a></li>   
+                            <li><a href="terms.html">Terms And Conditions</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom-row">
+                <div class="footer-copyright-payment">
+                    <div class="payment-methods-inline">
+                        <img src="assets/mastercard.png" alt="Mastercard">
+                        <img src="assets/visa.jpg" alt="Visa">
+                        <img src="assets/america ex.png" alt="American Express">
+                        <img src="assets/disc.jpg" alt="Discover">
+                        <img src="assets/pay.png" alt="PayPal">
+                        <img src="assets/amazon.png" alt="Amazon Pay">
+                    </div>
+                </div>
+                <p class="copyright-text-inline">Copyright © 2025 QLA Solutions. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <button id="scrollToTopBtn" title="Go to top"><i class="fas fa-arrow-up"></i></button>
+
+    <script src="script.js"></script>
+</body>
+</html>

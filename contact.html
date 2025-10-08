@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - QLA Solutions</title>
+    <link rel="stylesheet" href="style.css"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="icon" type="image/png" href="assets/QLA_Solutionss.png">
+</head>
+
+<body>
+
+    <header id="page-header">
+        <!-- Top Bar -->
+        <div class="top-bar">
+            <div class="container">
+                <div class="social-icons">
+                    <span class="divider-line"></span>
+                    <p class="phone-number">+1 863 800 0091</p>
+                    <span class="divider-line"></span>
+                </div>
+                <div class="contact-info">
+                    <span class="divider-line"></span>
+                    <a href="mailto:qlaenterprisesservices@gmail.com"><i class="fas fa-envelope"></i>qlaenterprisesservices@gmail.com</a>
+                    <span class="divider-line"></span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Navigation -->
+        <nav class="main-nav" id="main-navbar">
+            <div class="container">
+                <a href="index.html" class="logo"> 
+                    <img src="assets/QLA_Solutionss.png" alt="QLA Solutions Logo">
+                </a>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="portfolio.html">Portfolios</a></li>
+                    <li><a href="contact.html" class="active">Contacts</a></li>
+                </ul>
+                <button class="mobile-menu-toggle" id="mobile-menu-toggle-btn" aria-label="Open Menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Mobile Navigation Panel -->
+    <div class="mobile-nav-panel" id="mobile-nav">
+        <button class="mobile-menu-close" id="mobile-menu-close-btn" aria-label="Close Menu">
+            <i class="fas fa-times"></i>
+        </button>
+        <ul class="mobile-nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="portfolio.html">Portfolios</a></li>
+            <li><a href="contact.html" class="active">Contacts</a></li>
+        </ul>
+    </div>
+
+    <section class="page-banner-section">
+        <div class="banner-background-animation"></div>
+        <div class="container banner-content-container">
+            <div class="banner-text"><h1>Contact Us</h1></div>
+            <div class="banner-breadcrumbs">
+                <a href="index.html">HOME</a>
+                <span class="breadcrumb-separator"><i class="fas fa-chevron-right"></i></span>
+                <span>Contact Us</span>
+            </div>
+        </div>
+    </section> 
+
+    <section class="contact-us-section">
+        <div class="container contact-grid">
+            <div class="contact-info-left animate-on-scroll-group">
+                <h2 class="animate-text-item-fade">Contact Us</h2>
+                <p class="animate-text-item-fade">We're here to help! Give us a call or drop by anytime. We strive to answer all inquiries within 24 hours on business days and are happy to assist with your questions.</p>
+                <div class="contact-detail-item animate-text-item-fade">
+                    <div class="contact-detail-icon"><i class="fas fa-globe-americas"></i></div>
+                    <div class="contact-detail-text">
+                        <h4>Our Address:</h4>
+                        <p>PO Box 861412 Warrenton, VA 20187<br>Ph# +1 863 800 0091</p>
+                    </div>
+                </div>
+                <div class="contact-detail-item animate-text-item-fade">
+                    <div class="contact-detail-icon"><i class="fas fa-envelope"></i></div>
+                    <div class="contact-detail-text">
+                        <h4>Our Mailbox:</h4>
+                        <p><a href="mailto:qlaenterprisesservices@gmail.com">qlaenterprisesservices@gmail.com</a></p>
+                    </div>
+                </div>
+            </div>
+            <div class="contact-form-right">
+                <h3>Ready to Get Started?</h3>
+                <p class="form-note">Your email address will not be published. Required fields are marked *</p>
+                <form method="POST" class="contact-form" id="mainContactPageForm">
+                    <div class="form-group">
+                        <input type="text" id="contactPageName" name="sender_name" placeholder="Your Name *" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="contactPageEmail" name="sender_email" placeholder="Your Email *" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="contactPageMessage" name="message_content" rows="6" placeholder="Message..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-contact-submit">SEND MESSAGE</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section class="map-section">
+        <div class="map-container">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3113.3083648101574!2d-77.7722478!3d38.7107287!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89b67d1971ba9315%3A0x62590c793324811a!2sWarrenton%20Chase%20Dr%2C%20Virginia%2020187%2C%20USA!5e0!3m2!1sen!2s" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe> 
+        </div>
+    </section>
+    
+    <footer class="site-footer-darkblue">
+        <div class="container footer-main-container">
+            <div class="footer-top-row">
+                <div class="footer-newsletter">
+                   <h3>We bake emails too. <br>Contact us to receive the latest news.</h3>
+                    <form class="newsletter-form" id="footerNewsletterForm">
+                        <input type="email" name="footer_email" placeholder="Email Address" required>
+                        <button type="submit" aria-label="Subscribe"><i class="fas fa-arrow-right"></i></button>
+                    </form>
+                </div>
+                <div class="footer-nav-columns">
+                    <div class="footer-nav-col">
+                        <h4>GET IN TOUCH</h4> 
+                        <ul>
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="about.html">About Us</a></li>
+                            <li><a href="services.html">Services</a></li>
+                            <li><a href="portfolio.html">Portfolios</a></li>
+                            <li><a href="contact.html">Contacts</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-nav-col">
+                        <h4>COMPANY RULES</h4> 
+                        <ul>
+                            <li><a href="faq.html">FAQ</a></li>     
+                            <li><a href="use.html">Terms of Use</a></li>
+                            <li><a href="privacy.html">Privacy</a></li>   
+                            <li><a href="terms.html">Terms And Conditions</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom-row">
+                <div class="footer-copyright-payment">
+                    <div class="payment-methods-inline">
+                        <img src="assets/mastercard.png" alt="Mastercard">
+                        <img src="assets/visa.jpg" alt="Visa">
+                        <img src="assets/america ex.png" alt="American Express">
+                        <img src="assets/disc.jpg" alt="Discover">
+                        <img src="assets/pay.png" alt="PayPal">
+                        <img src="assets/amazon.png" alt="Amazon Pay">
+                    </div>
+                </div>
+                <p class="copyright-text-inline">Copyright © 2025 QLA Solutions. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+  
+    <button id="scrollToTopBtn" title="Go to top"><i class="fas fa-arrow-up"></i></button>
+
+    <script src="script.js"></script>
+</body>
+</html>
